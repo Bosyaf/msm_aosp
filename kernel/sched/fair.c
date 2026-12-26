@@ -8059,11 +8059,7 @@ idle:
 		if (new_tasks > 0)
 			goto again;
 	}
-	
-#ifdef CONFIG_SMP
-	scx_notify_pick_idle(cpu_of(rq));
-#endif
-	
+
 	return NULL;
 }
 
